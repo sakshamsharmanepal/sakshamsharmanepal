@@ -4,17 +4,24 @@
 
 ### Official Profiles & Contact
 - **Website:** https://sakshamsharmanepal.github.io/sakshamsharma/
+- **GitHub:** https://github.com/sakshamsharmanepal
 - **LinkedIn:** https://www.linkedin.com/in/sakshamsharmanepal
-- **X (Twitter):** [https://x.com](https://x.com)
+- **Hashnode:** https://sakshamsharmanepal.hashnode.dev
+- **DEV.to:** https://dev.to/sakshamsharmanepal
+- **X (Twitter):** https://x.com/sakshamsharmanp
 - **Email:** connect@sakshamsharma.work.gd | controlsaksham@gmail.com
 - **Phone:** +977-9847649312
 
 ### Featured Repository
-- **[termux-python-utils](https://github.com):** Python environment utilities and diagnostic tools for Termux and Linux.
+- **[termux-python-utils](https://github.com/sakshamsharmanepal/termux-python-utils):** Python environment utilities and diagnostic tools for Termux and Linux.
 
 ## Articles & Writing
 
-Read my technical guides on [DEV.to (@sakshamsharmanepal)](https://dev.to/sakshamsharmanepal):
+### Hashnode ([Saksham Sharma — Security & Dev Notes](https://sakshamsharmanepal.hashnode.dev))
+- [Running Open-Source LLMs & Local AI Tools Safely on Linux and Termux](https://sakshamsharmanepal.hashnode.dev/running-open-source-llms-local-ai-tools-safely-on-linux-and-termux)
+- [Automating Android & Termux Workflows With Python and Clean Scripting](https://sakshamsharmanepal.hashnode.dev/sakshamsharmanepal-automating-android-termux-workflows-with-python-and-clean-scripting)
+- [Fine-Tune & Abliterate Open-Source LLMs in Google Colab](https://sakshamsharmanepal.hashnode.dev/fine-tuning-abliterating-open-source-llms-step-by-step-in-google-colab)
 
+### DEV.to ([@sakshamsharmanepal](https://dev.to/sakshamsharmanepal))
 - [Essential Linux Networking Commands for Cybersecurity & Daily Troubleshooting](https://dev.to/sakshamsharmanepal/essential-linux-networking-commands-for-cybersecurity-daily-troubleshooting-3ik2)
-- [Checking Your Python Environment in Termux & Linux with termux-python-utils](https://dev.to/sakshamsharmanepal/checking-your-python-environment-in-termux-linux-with-termux-python-utils-1dj)
+- [Checking Your Python Environment in Termux & Linux with termux-python-utils](
