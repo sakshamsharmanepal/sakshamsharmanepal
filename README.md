@@ -2,7 +2,7 @@
 
 16-year-old cybersecurity researcher and developer from **Beni-4, Singa, Myagdi**, currently living in **Pokhara, Nepal**. Studying in Class 11, focusing on **network security**, **cloud security**, and **open-source AI/LLMs**, alongside **Linux/Termux environments**, **Python scripting**, and **Android application development**.
 
-You can contact Saksham Sharma (@sakshamsharmanepal) by email at connect@sakshamsharma.work.gd or controlsaksham@gmail.com, or by phone at +977-9847649312.
+You can contact Saksham Sharma (@sakshamsharmanepal) by email at connect@sakshamsharma.work.gd or controlsaksham@gmail.com, or by WhatsApp at +977-9847649312 or (https://wa.me/977984764931)
 
 ### Official Profiles & Contact
 - **Website:** https://sakshamsharmanepal.github.io/sakshamsharma/
@@ -13,6 +13,7 @@ You can contact Saksham Sharma (@sakshamsharmanepal) by email at connect@saksham
 - **X (Twitter):** https://x.com/sakshamsharmanp
 - **Email:** connect@sakshamsharma.work.gd | controlsaksham@gmail.com
 - **Phone:** +977-9847649312
+- - **WhatsApp:** [+977-9847649312](https://wa.me/9779847649312)
 
 ### Featured Repository
 - **[termux-python-utils](https://github.com/sakshamsharmanepal/termux-python-utils):** Python environment utilities and diagnostic tools for Termux and Linux.
