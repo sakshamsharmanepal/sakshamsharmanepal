@@ -2,6 +2,8 @@
 
 16-year-old cybersecurity researcher and developer from **Beni-4, Singa, Myagdi**, currently living in **Pokhara, Nepal**. Studying in Class 11, focusing on **network security**, **cloud security**, and **open-source AI/LLMs**, alongside **Linux/Termux environments**, **Python scripting**, and **Android application development**.
 
+You can contact Saksham Sharma (@sakshamsharmanepal) by email at connect@sakshamsharma.work.gd or controlsaksham@gmail.com, or by phone at +977-9847649312.
+
 ### Official Profiles & Contact
 - **Website:** https://sakshamsharmanepal.github.io/sakshamsharma/
 - **GitHub:** https://github.com/sakshamsharmanepal
@@ -24,4 +26,4 @@
 
 ### DEV.to ([@sakshamsharmanepal](https://dev.to/sakshamsharmanepal))
 - [Essential Linux Networking Commands for Cybersecurity & Daily Troubleshooting](https://dev.to/sakshamsharmanepal/essential-linux-networking-commands-for-cybersecurity-daily-troubleshooting-3ik2)
-- [Checking Your Python Environment in Termux & Linux with termux-python-utils](
+- [Checking Your Python Environment in Termux & Linux with termux-python-utils](https://dev.to/sakshamsharmanepal/checking-your-python-environment-in-termux-linux-with-termux-python-utils-1dj)
